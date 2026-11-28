@@ -1,0 +1,7 @@
+# NUR für lokale Tests kopieren nach .dev.vars; niemals hochladen.
+ADMIN_CODE_HASH=HIER_DEN_HASH_AUS_ADMIN_GENERATE_EINTRAGEN
+RATE_LIMIT_SECRET=HIER_DAS_ZUFAELLIGE_GEHEIMNIS_EINTRAGEN
+PUBLIC_DEPLOYMENT=false
+# Für öffentliche Bereitstellung zusätzlich kostenlose Turnstile-Schlüssel setzen:
+# TURNSTILE_SITE_KEY=
+# TURNSTILE_SECRET_KEY=

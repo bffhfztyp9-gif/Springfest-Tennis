@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tennis-springtime",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "assets": {"directory":"./dist","binding":"ASSETS","not_found_handling":"single-page-application","run_worker_first":true},
+  "d1_databases": [{"binding":"DB","database_name":"tennis-springtime","database_id":"00000000-0000-4000-8000-000000000000","migrations_dir":"migrations"}],
+  "triggers":{"crons":["17 3 * * *"]},
+  "observability":{"enabled":false},
+  "vars": {
+    "PUBLIC_DEPLOYMENT":"true",
+    "RETENTION_DAYS":"30",
+    "PRIVACY_CONTROLLER":"",
+    "PRIVACY_CONTACT":"",
+    "PRIVACY_ADDRESS":""
+  }
+}

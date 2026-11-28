@@ -1,0 +1,4 @@
+// Never cache API responses, submissions or authenticated data.
+self.addEventListener('install',()=>self.skipWaiting());
+self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const key of await caches.keys())await caches.delete(key);await self.clients.claim();})()));
+self.addEventListener('fetch',event=>{if(event.request.method!=='GET'||event.request.mode!=='navigate'||new URL(event.request.url).pathname.startsWith('/api/'))return;event.respondWith(fetch(event.request).catch(()=>new Response('<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Frühlingsfest offline</title><h1>Gleich wieder verbunden.</h1><p>Zum Anmelden brauchst du Internet. Offline wird keine Anmeldung gespeichert.</p><p><a href="/">Erneut versuchen</a></p></html>',{headers:{'Content-Type':'text/html;charset=utf-8','Cache-Control':'no-store'}})));});

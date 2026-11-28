@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "Tennis Springtime · Frühlingsfest",
+  "short_name": "Springtime",
+  "lang": "de",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f8f0",
+  "theme_color": "#23533e",
+  "description": "Erst Tennisturnier, dann Frühlingsfest mit Buffet. Gemeinsam feiern im Tennisverein.",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
